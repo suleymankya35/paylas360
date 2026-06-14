@@ -19,11 +19,6 @@ Paylaş360, komşuların ve toplulukların ellerindeki kullanılmayan eşyaları
 - **Lucide React** (İkon seti)
 - **Context API** (Global state yönetimi)
 
-## 📱 Prototip
-
-Uygulamanın çalışan prototipine aşağıdaki bağlantıdan ulaşabilirsiniz:
-
-🔗 https://019e4538-9b4d-7b20-936c-7e820f0d6867.arena.site/
 
 ## 🚀 Kurulum
 
